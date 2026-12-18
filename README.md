@@ -1,5 +1,7 @@
 # OURS MCP Server (`ours-mcp` v1.1)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-oursmemeg-dev-ours-mcp-c2592a7f/badge.svg)](https://www.tensorblock.co/mcp/servers/github-oursmemeg-dev-ours-mcp-c2592a7f)
+
 [![oursmemeg-dev/ours-mcp MCP server](https://glama.ai/mcp/servers/oursmemeg-dev/ours-mcp/badges/score.svg)](https://glama.ai/mcp/servers/oursmemeg-dev/ours-mcp)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![ARD 1.0](https://img.shields.io/badge/ARD_1.0-100%2F100-brightgreen)](https://ours.meme/.well-known/ai-catalog.json)
