@@ -10,7 +10,7 @@ Or verify live against the OURS OpenAPI 3.1 endpoint from any terminal (no Hummi
 
 Architecture:
 - Scans OURS perpetual markets across 11 real-time Pyth Network feeds on BNB Smart Chain:
-  BTC, ETH, XAU, XAG, BNB, SOL, XRP, DOGE, HYPE, TRX, PYTH
+  BTC, ETH, BNB, SOL, XAU
 - Targets directional OI skew (`|longPct - 50%| >= min_oi_skew_pct`) where opening on the
   minority OI side qualifies for the 0.02% (2 bps) OI-balancing fee (vs 0.035% standard fee)
   with 0% profit haircut and positive net hourly funding carry.
@@ -101,15 +101,9 @@ except ImportError:
 SUPPORTED_PYTH_FEEDS = (
     "BTC",
     "ETH",
-    "XAU",
-    "XAG",
     "BNB",
     "SOL",
-    "XRP",
-    "DOGE",
-    "HYPE",
-    "TRX",
-    "PYTH",
+    "XAU",
 )
 
 
@@ -304,7 +298,7 @@ class OursMemeOiArbConfig(BaseClientModel):
     )
     underlying: str = Field(
         default="BTC",
-        description="OURS Pyth underlying feed (BTC, ETH, XAU, XAG, BNB, SOL, XRP, DOGE, HYPE, TRX, PYTH) or ALL",
+        description="OURS Pyth underlying feed (BTC, ETH, BNB, SOL, XAU) or ALL",
     )
     collateral_usdc: Decimal = Field(
         default=Decimal("100"),

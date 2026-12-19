@@ -4,7 +4,7 @@ Production-ready **TypeScript** and **Python** reference engines for quantitativ
 
 - **OpenAPI 3.1 Specification**: `https://devapi.ours.meme/api/agent/openapi.json`
 - **Streamable HTTP MCP Endpoint**: `https://devapi.ours.meme/api/mcp`
-- **Supported Pyth Network Oracle Feeds (11 Real-Time Feeds)**: `BTC`, `ETH`, `XAU` (24/7 Gold), `XAG` (24/7 Silver), `BNB`, `SOL`, `XRP`, `DOGE`, `HYPE`, `TRX`, `PYTH`
+- **Supported Pyth Network Oracle Feeds (5 real-time feeds)**: `BTC`, `ETH`, `BNB`, `SOL`, `XAU` (24/7 Gold)
 
 > **Network Note**: The public sandbox (`https://devapi.ours.meme`) currently runs on **BNB Smart Chain Testnet (`chainId: 97`)**. Set `OURSMEME_API_URL` to the production endpoint on Mainnet (`chainId: 56`) without changing any client logic.
 
@@ -28,7 +28,7 @@ Production-ready **TypeScript** and **Python** reference engines for quantitativ
 
 ### Strategy A: `2-bps` Minority-Side OI Rebalancing + Funding Carry Arbitrage
 Permissionless community and official perpetual markets on OURS frequently develop directional open-interest skew (for example, `longPct > 75%` during retail rallies or `< 25%` during selloffs).
-1. **Scan Skew (`list_markets`)**: Identify markets across the 11 Pyth feeds where `|longPct - 50%| >= threshold` and pool depth exceeds your desk minimum.
+1. **Scan Skew (`list_markets`)**: Identify markets across the 5 Pyth feeds where `|longPct - 50%| >= threshold` and pool depth exceeds your desk minimum.
 2. **Enter Minority Side at `2 bps` (`build_open_position`)**:
    - If `longPct > 50%`, open **short** on OURS at **`0.02%` (`2 bps`)** and hedge **long** delta on an external venue (Binance/OKX/Bybit perp or spot).
    - If `longPct < 50%`, open **long** on OURS at **`0.02%` (`2 bps`)** and hedge **short** delta externally.

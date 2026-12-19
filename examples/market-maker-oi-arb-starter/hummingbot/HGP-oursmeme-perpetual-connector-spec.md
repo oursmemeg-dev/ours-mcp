@@ -16,7 +16,7 @@
 
 ### Why `ours.meme` Matters for Hummingbot Market Makers & Arbitrageurs
 
-OURS (`ours.meme`) is an AI-native perpetual DEX launchpad on BNB Smart Chain combining **USDC-margined pools** (`OLP` single-market pools and `OLV` project shared vaults) with **isolated Meme token-margined perpetuals** across **11 real-time Pyth Network price feeds** (`BTC`, `ETH`, `XAU`, `XAG`, `BNB`, `SOL`, `XRP`, `DOGE`, `HYPE`, `TRX`, `PYTH`):
+OURS (`ours.meme`) is an AI-native perpetual DEX launchpad on BNB Smart Chain combining **USDC-margined pools** (`OLP` single-market pools and `OLV` project shared vaults) with **isolated Meme token-margined perpetuals** across **5 real-time Pyth Network price feeds** (`BTC`, `ETH`, `BNB`, `SOL`, `XAU`):
 
 1. **`0.02%` (`2 bps`) OI-Balancing Fee Advantage**: Opening on the minority OI side or closing on the majority OI side pays **`0.02%` (`2 bps`)** (vs **`0.035%` (`3.5 bps`)** standard execution fee), creating structural positive basis + hourly funding arbitrage against Binance/OKX/Hyperliquid perpetuals whenever retail sentiment skews `longPct`.
 2. **`0%` Profit Haircut & Pure Pyth Pricing**: Zero platform spread markup on Pyth Network bid/ask quotes and `0%` profit haircut (`1%` of realized net profit on profitable closes routes to on-chain `RiskReserve`).
@@ -33,7 +33,7 @@ Per [Hummingbot Governance Proposals (`docs/about/proposals.md`)](https://hummin
 
 1. **Today (Zero Governance Wait)**:
    - Quant desks drop [`oursmeme_oi_funding_arb_v2.py`](./oursmeme_oi_funding_arb_v2.py) directly into `hummingbot/scripts/` to run delta-neutral `2-bps` OI-balancing basis arbitrage paired with Hummingbot's native CEX perpetual connectors.
-   - Hummingbot Condor & AI agent users install the [`oursmeme-bnb-perp-arb`](https://github.com/hummingbot/skills) skill to scan 11 Pyth feeds, compare CEX spreads via local `HUMMINGBOT_API_URL`, and build non-custodial calldata.
+   - Hummingbot Condor & AI agent users install the [`oursmeme-bnb-perp-arb`](https://github.com/hummingbot/skills) skill to scan 5 Pyth feeds, compare CEX spreads via local `HUMMINGBOT_API_URL`, and build non-custodial calldata.
 2. **Mainnet (`chainId: 56`) Cutover & HGP Co-Sponsorship**:
    - Coordinate Exchange Partnership / Bounty HGP co-sponsorship with **Hummingbot Foundation** (`operations@hummingbot.org`), satisfying the 200,000 HBOT proposal threshold, 2+ days Discord `#proposals` review, and 3-day Snapshot vote (`hbot.eth`, 5M HBOT quorum).
    - Submit the core `PerpetualDerivativePyBase` PR against `hummingbot/hummingbot` (`development` branch, prefix `(feat) Add oursmeme_perpetual derivative connector`) with `>= 80%` unit test diff-coverage (`make development-diff-cover`).

@@ -3,7 +3,7 @@
 OURS (ours.meme) — Institutional Market-Maker & 2-bps OI-Balancing Arbitrage Starter (Python 3.10+)
 
 Features:
-- Scans all 11 Pyth Network perpetual feeds (BTC, ETH, XAU, XAG, BNB, SOL, XRP, DOGE, HYPE, TRX, PYTH)
+- Scans all 5 Pyth Network perpetual feeds (BTC, ETH, BNB, SOL, XAU)
 - Identifies OI-skewed markets eligible for 0.02% (2 bps) minority-side entry + positive funding carry (0% profit haircut)
 - Builds deterministic, non-custodial EVM calldata for:
   1) SubaccountRouter bounded hot-key session delegation (`build_agent_authorize`)

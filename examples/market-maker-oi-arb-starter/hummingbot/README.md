@@ -45,4 +45,4 @@ python3 examples/market-maker-oi-arb-starter/hummingbot/oursmeme_oi_funding_arb_
    >>> status
    ```
 
-By default, `dry_run` is `True`, so Hummingbot continuously scans OURS 11 Pyth feeds (`BTC`, `ETH`, `XAU`, `XAG`, `BNB`, `SOL`, `XRP`, `DOGE`, `HYPE`, `TRX`, `PYTH`), compares net hourly funding carry against your connected CEX perpetual, builds deterministic `2-bps` calldata, and renders the live opportunity matrix in `status`.
+By default, `dry_run` is `True`, so Hummingbot continuously scans OURS 5 Pyth feeds (`BTC`, `ETH`, `BNB`, `SOL`, `XAU`), compares net hourly funding carry against your connected CEX perpetual, builds deterministic `2-bps` calldata, and renders the live opportunity matrix in `status`.
