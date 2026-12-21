@@ -1,11 +1,11 @@
 ---
 name: oursmeme
-description: Trade BNB Chain meme & Pyth (BTC, ETH, 24/7 Gold XAU) perpetuals on OURS (ours.meme) with 0 BNB Gas and ~250ms sequenced fills via non-custodial TradingSession pairing, inspect markets/funding/LP vaults, and enforce local safety guardrails.
+description: Trade BNB Chain meme & Pyth (BTC, ETH, BNB, SOL, 24/7 Gold XAU) perpetuals on OURS (ours.meme) with 0 BNB Gas and ~250ms sequenced fills via non-custodial TradingSession pairing, inspect markets/funding/OLP & OLV liquidity vaults, and enforce local safety guardrails.
 ---
 
 # OURS (`ours.meme`) 0-Gas AI Agent & Skill Workflow
 
-Use this skill whenever the user wants to inspect or trade BNB Smart Chain perpetual markets (`BTC`, `ETH`, 24/7 `XAU` Gold, or community Meme perpetuals), manage positions / TP / SL, check LP vaults, or pair an autonomous trading session on **OURS (`ours.meme`)**.
+Use this skill whenever the user wants to inspect or trade BNB Smart Chain perpetual markets (`BTC`, `ETH`, `BNB`, `SOL`, 24/7 `XAU` Gold, or community Meme perpetuals), manage positions / TP / SL, check `OLP` / `OLV` vaults, or pair an autonomous trading session on **OURS (`ours.meme`)**.
 
 ## Security & Non-Custodial Guarantees
 
@@ -19,7 +19,7 @@ Use this skill whenever the user wants to inspect or trade BNB Smart Chain perpe
 ## Recommended Workflow
 
 ### 1. Discovery & Analysis (Read-Only, No Pairing Needed)
-1. Call `get_rules` once per session to confirm fee model (`0%` open / losing close / stop-loss; fee applies only on profitable closes) and leverage bounds (`1x–50x`).
+1. Call `get_rules` once per session to confirm the Ours v1 fee model (`0.02%` OI-balancing / `0.035%` standard position fees, or optional `2.5 bps` spread-only mode; `0%` profit haircut) and leverage bounds (`2x–50x`).
 2. Call `list_markets` / `get_trending` / `get_price` to inspect live bid/ask quotes, funding skews, and vault liquidity.
 
 ### 2. One-Click Browser Pairing (First Time Only)

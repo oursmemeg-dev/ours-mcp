@@ -1,4 +1,4 @@
-# Ours MCP Server (`ours-mcp` v1.1.3)
+# Ours MCP Server (`ours-mcp` v1.1.6)
 
 [![oursmemeg-dev/ours-mcp MCP server](https://glama.ai/mcp/servers/oursmemeg-dev/ours-mcp/badges/score.svg)](https://glama.ai/mcp/servers/oursmemeg-dev/ours-mcp)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
@@ -50,7 +50,7 @@ python3 ours-mcp/examples/market-maker-oi-arb-starter/hummingbot/oursmeme_oi_fun
 
 ---
 
-## Why Local `ours-mcp` v1.1.3? (56 Tools = 48 Upstream + 8 Local 0-Gas Tools)
+## Why Local `ours-mcp` v1.1.6? (56 Tools = 48 Upstream + 8 Local 0-Gas Tools)
 
 While remote HTTP (`https://devapi.ours.meme/api/mcp`) provides 48 read-only and unsigned calldata builder tools (and `https://devapi.ours.meme/api/baw/mcp` provides 50 tools for Binance Agentic Wallet `baw`), running **`npx -y ours-mcp`** locally enables **non-custodial 0-BNB-Gas order execution in ~250ms** without ever exposing your main wallet private key:
 
@@ -130,7 +130,22 @@ For VS Code / GitHub Copilot (`.vscode/mcp.json`):
 | `ours_pair_start` | Generate local `TradingSession` key & open 1-click browser pairing URL (`127.0.0.1` auto-callback + remote token) |
 | `ours_pair_complete` | Verify loopback pairing or import `ours_pair_v1_...` token on remote SSH / cloud servers |
 | `ours_set_guardrails` | Configure `paused` kill-switch, `maxMarginPerOrderUsdc`, `maxLeverage`, `dailyMarginCapUsdc`, `allowedMarkets` |
-| `ours_open_position` | Execute 0-Gas market (~250ms Sequencer) or limit / TP / SL open order |
-| `ours_close_position` | Execute 0-Gas market (~250ms Sequencer back to Vault) or limit close order |
-| `ours_set_tp_sl` | Place or update 0-Gas Take-Profit / Stop-Loss orders via `GaslessOrders` |
+| `ours_open_position` | Execute 0-Gas market (~250ms Sequencer, `OursSettlementRouter` EIP-712) or limit / TP / SL open order (supports optional `channelId` attribution) |
+| `ours_close_position` | Execute 0-Gas market (~250ms Sequencer back to Vault) or limit close order (supports optional `channelId` attribution) |
+| `ours_set_tp_sl` | Place or update 0-Gas Take-Profit / Stop-Loss orders via `GaslessOrders` (supports optional `channelId` attribution) |
 | `ours_cancel_orders` | Cancel pending orders with 0 BNB Gas via `GaslessOrders` |
+
+---
+
+## Pinned Signing Contracts (BSC Testnet, `chainId 97` — Ours v1)
+
+To protect local `TradingSession` keys against spoofed EIP-712 domains, `lib/signing-policy.mjs` pins the official Ours v1 BSC Testnet signing contracts (`OursSettlementRouter` domain for sequenced orders):
+
+| Contract | Address |
+| --- | --- |
+| `USDC` | `0x1779d6e43f77d3079f79ab02b1a54177235391d3` |
+| `SequencedSettlementRouter` | `0xd4c0b5a96c0c07e007b7b4dcb852cd6df004ebd3` |
+| `SequencerVault` | `0x918c8908486c57608db45a733481674ef4c3dc3e` |
+| `GaslessOrders` | `0xed3b2495613893c1eb7368e403b19d7f7c5102cb` |
+| `OrderVault` | `0x8d486aaa949927777f1d26d2ecbb8e24cbe27106` |
+| `ExchangeRouter` | `0xed76290aab7c092d2bc654cee1fa07a49af83c9d` |
