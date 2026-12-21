@@ -1,9 +1,9 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.oursmemeg-dev/oursmeme",
+  "name": "io.github.muranwirebaugh-cmyk/oursmeme",
   "title": "OursMeme BNB Chain Perpetuals",
   "description": "56-tool BNB Chain perpetual DEX MCP with 0-Gas 250ms TradingSession execution, Pyth quotes & calldata.",
-  "version": "1.1.6",
+  "version": "1.1.4",
   "websiteUrl": "https://ours.meme/agent",
   "icons": [
     {
@@ -12,7 +12,7 @@
     }
   ],
   "repository": {
-    "url": "https://github.com/oursmemeg-dev/ours-mcp",
+    "url": "https://github.com/muranwirebaugh-cmyk/ours-mcp",
     "source": "github",
     "id": "1472592027"
   },

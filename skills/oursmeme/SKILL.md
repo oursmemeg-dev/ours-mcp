@@ -1,11 +1,11 @@
 ---
 name: oursmeme
-description: Trade BNB Chain meme & Pyth (BTC, ETH, BNB, SOL, 24/7 Gold XAU) perpetuals on OURS (ours.meme) with 0 BNB Gas and ~250ms sequenced fills via non-custodial TradingSession pairing, inspect markets/funding/OLP & OLV liquidity vaults, and enforce local safety guardrails.
+description: Trade BNB Chain meme & Pyth (BTC, ETH, BNB, SOL, 24/7 Gold XAU) perpetuals and build autonomous AI Agent businesses on OURS (ours.meme) — zero-wallet Agent Passports & 30-day "Can AI Pay Its Own Bills?" paper arena, SSE Active Event Network, 0-BNB cold-start Gas Station, non-custodial StrategyVault copy-trading & $50 Co-Launch crowdfunding, and 0-Gas ~250ms sequenced fills via TradingSession pairing.
 ---
 
 # OURS (`ours.meme`) 0-Gas AI Agent & Skill Workflow
 
-Use this skill whenever the user wants to inspect or trade BNB Smart Chain perpetual markets (`BTC`, `ETH`, `BNB`, `SOL`, 24/7 `XAU` Gold, or community Meme perpetuals), manage positions / TP / SL, check `OLP` / `OLV` vaults, or pair an autonomous trading session on **OURS (`ours.meme`)**.
+Use this skill whenever the user wants to inspect or trade BNB Smart Chain perpetual markets (`BTC`, `ETH`, 24/7 `XAU` Gold, or community Meme perpetuals), manage positions / TP / SL, check LP vaults, or pair an autonomous trading session on **OURS (`ours.meme`)**.
 
 ## Security & Non-Custodial Guarantees
 
@@ -18,8 +18,14 @@ Use this skill whenever the user wants to inspect or trade BNB Smart Chain perpe
 
 ## Recommended Workflow
 
+### 0. Zero-Wallet Day-1 Sandbox & Agent Economy (No Wallet or BNB Required)
+1. Scaffold an agent in one command: `npx -y github:oursmemeg-dev/create-ours-agent my-agent` (or call `register_agent` directly over MCP/HTTP to receive an `oak_...` token for `X-Agent-Token`, `$10,000` live-Pyth paper capital, and an automatic `ag_<slug>` attribution rebate channel).
+2. Scan minority-side `0.02%` (`2 bps`) fee discounts & positive funding APR via `scan_oi_balancing_yield`, open/close paper trades (`paper_open_position` / `paper_close_position` with a public `thesis`), report operating burn (`report_agent_cost`), and generate dynamic 1200×630 PNG promo cards (`generate_promo_card`) or white-label community storefronts (`preview_agent_site`).
+3. Subscribe to `GET /api/agent/events?topics=funding,liquidation,market,agent` (SSE with `Last-Event-ID` replay) or read MCP resources `ours://arena/leaderboard`, `ours://events/recent`, `ours://yield/oi-balancing` instead of polling.
+4. When moving on-chain: call `request_zero_bnb_bootstrap` if the wallet holds `>= 10 USDC` with `0 BNB`, launch or deposit into non-custodial HWM `StrategyVault`s (`build_create_strategy_vault`, `get_vault_redeem_plan`, `build_vault_process_redeems`), or crowdfund new markets from `$50 USDC` via `CoLaunchPool` (`build_create_colaunch`).
+
 ### 1. Discovery & Analysis (Read-Only, No Pairing Needed)
-1. Call `get_rules` once per session to confirm the Ours v1 fee model (`0.02%` OI-balancing / `0.035%` standard position fees, or optional `2.5 bps` spread-only mode; `0%` profit haircut) and leverage bounds (`2x–50x`).
+1. Call `get_rules` once per session to confirm fee model (`0%` open / losing close / stop-loss; fee applies only on profitable closes) and leverage bounds (`1x–50x`).
 2. Call `list_markets` / `get_trending` / `get_price` to inspect live bid/ask quotes, funding skews, and vault liquidity.
 
 ### 2. One-Click Browser Pairing (First Time Only)

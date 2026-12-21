@@ -1,7 +1,7 @@
 {
   "name": "ours-mcp",
-  "version": "1.1.6",
-  "description": "Official Model Context Protocol (MCP) server, 0-Gas TradingSession executor & zero-dependency stdio bridge for OURS (ours.meme) — 56 non-custodial BNB Chain perpetual DEX tools covering live Pyth BTC, ETH, BNB, SOL & 24/7 Gold (XAU) quotes, 0.02% OI-balancing fees, 1-click browser pairing, 250ms sequenced market orders, TP/SL, and zero-lockup OLP/OLV LP vaults.",
+  "version": "1.1.4",
+  "description": "Official Model Context Protocol (MCP) server, 0-Gas TradingSession executor & zero-dependency stdio bridge for OURS (ours.meme) — 56 non-custodial BNB Chain perpetual DEX tools covering live Pyth BTC, ETH, BNB, SOL & 24/7 Gold (XAU) quotes, 0.02% OI-balancing fees, 1-click browser pairing, 250ms sequenced market orders, TP/SL, and zero-lockup GM/MLV LP vaults.",
   "type": "module",
   "bin": {
     "ours-mcp": "./bin/ours-mcp.mjs"
@@ -15,7 +15,8 @@
     "LICENSE"
   ],
   "scripts": {
-    "start": "node ./bin/ours-mcp.mjs"
+    "start": "node ./bin/ours-mcp.mjs",
+    "test": "node --test ./test/*.test.mjs"
   },
   "keywords": [
     "mcp",
@@ -33,7 +34,7 @@
   "homepage": "https://ours.meme",
   "repository": {
     "type": "git",
-    "url": "https://github.com/oursmemeg-dev/ours-mcp.git"
+    "url": "https://github.com/muranwirebaugh-cmyk/ours-mcp.git"
   },
   "license": "MIT",
   "engines": {

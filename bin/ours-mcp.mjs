@@ -20,6 +20,12 @@ function resolveEffectiveApiKey() {
   return saved?.apiKey || '';
 }
 
+function resolveEffectiveAgentToken() {
+  if (process.env.OURS_AGENT_TOKEN) return process.env.OURS_AGENT_TOKEN.trim();
+  const saved = loadSessionState(process.env);
+  return typeof saved?.agentToken === 'string' ? saved.agentToken.trim() : '';
+}
+
 function hasValidId(msg) {
   return Boolean(msg && typeof msg === 'object' && (typeof msg.id === 'string' || typeof msg.id === 'number'));
 }
@@ -162,12 +168,16 @@ rl.on('line', async (line) => {
   }
 
   const apiKey = resolveEffectiveApiKey();
+  const agentToken = resolveEffectiveAgentToken();
   const headers = {
     'Content-Type': 'application/json',
     Accept: 'application/json, text/event-stream',
   };
   if (apiKey) {
     headers['X-API-Key'] = apiKey;
+  }
+  if (agentToken) {
+    headers['X-Agent-Token'] = agentToken;
   }
 
   pending++;
