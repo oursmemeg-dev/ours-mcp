@@ -64,10 +64,35 @@ claude mcp add --transport http oursmeme https://devapi.ours.meme/api/mcp
 ### Run Tests from Source
 
 ```bash
-git clone https://github.com/muranwirebaugh-cmyk/ours-mcp.git
+git clone https://github.com/oursmemeg-dev/ours-mcp.git
 cd ours-mcp
 npm test
 ```
+
+---
+
+## BNB Smart Chain Mainnet (`chainId 56`) — Live `XFID` OI Imbalance (`0.02%` Fee) & Funding Rate Scanner
+
+Quant developers and AI Trading Agents can scan live BSC mainnet (`chainId 56`) isolated `OLP` pools and shared `OLV` vaults (`BTC`, `ETH`, `BNB`, `SOL`, `24/7 XAU`) with **zero private keys** using a single unauthenticated command:
+
+```bash
+curl -s https://api.ours.meme/api/v1/markets | node -e "
+const d = JSON.parse(require('fs').readFileSync(0, 'utf8'));
+const rows = (d.data || d.markets || d).filter(m => Number(m.chainId) === 56 || !m.chainId);
+console.table(rows.map(m => ({
+  market: m.symbol || m.name,
+  address: m.marketAddress || m.address,
+  longPct: m.longPct,
+  fundingHourly: m.fundingHourly,
+  oiBalanceFee: '0.02% (vs 0.035% standard)'
+})));
+"
+```
+
+Or ask your MCP-connected AI agent (using the 48 keyless read-only & unsigned-calldata tools):
+> *"Scan all BSC mainnet (`chainId 56`) `XFID` markets (`BTC`, `ETH`, `BNB`, `SOL`, `24/7 XAU`) for `longPct` skew, `fundingHourly` rate, and `0.02%` OI-balancing fee windows."*
+
+*Note: Read-only market-structure scanning with zero private key exposure. Not financial advice.*
 
 ---
 
