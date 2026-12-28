@@ -13,6 +13,14 @@ Official **Model Context Protocol (MCP)** server, **0-Gas TradingSession executo
 
 ---
 
+
+## Network Status
+
+| Environment | Chain ID | Web App | API / MCP | Notes |
+|---|---|---|---|---|
+| **BNB Smart Chain Mainnet** | `56` | https://ours.meme | https://api.ours.meme | **Live** — Ours v1, 5 Pyth perpetual markets (`BTC`, `ETH`, `BNB`, `SOL`, `24/7 XAU Gold`), `OLP` & `OLV`, `0.02%` / `0.035%` balanced fee |
+| **BNB Smart Chain Testnet** | `97` | https://test.ours.meme | https://devapi.ours.meme | Free `10,000,000 Test USDC` zero-risk sandbox |
+
 ## Why Local `ours-mcp` v1.1? (56 Tools = 48 Upstream + 8 Local 0-Gas Tools)
 
 While remote HTTP (`https://devapi.ours.meme/api/mcp`) provides 48 read-only & unsigned calldata builder tools, running **`npx -y ours-mcp`** locally unlocks **non-custodial 0-BNB-Gas order execution in ~250ms** without ever exposing your main wallet private key:
