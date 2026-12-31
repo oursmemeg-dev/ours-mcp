@@ -118,3 +118,7 @@ Or ask your MCP-connected AI agent (using the 48 keyless read-only & unsigned-ca
 | `ours_close_position` | Execute 0-Gas market (~250ms Sequencer back to Vault) or limit close order |
 | `ours_set_tp_sl` | Place or update 0-Gas Take-Profit / Stop-Loss orders via `GaslessOrders` |
 | `ours_cancel_orders` | Cancel pending orders with 0 BNB Gas via `GaslessOrders` |
+
+## Examples
+
+- [`examples/holiday-gold-xau-and-meme-scanner.mjs`](examples/holiday-gold-xau-and-meme-scanner.mjs) — Zero-dependency Node.js scanner querying `https://api.ours.meme/api/mcp` for 24/7 XAU Gold & BTC 50x Pyth perpetual funding skew and BEP-20 market creation parameters.
