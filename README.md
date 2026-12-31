@@ -129,3 +129,4 @@ Or ask your MCP-connected AI agent (using the 48 keyless read-only & unsigned-ca
 ## Examples
 
 - [`examples/holiday-gold-xau-and-meme-scanner.mjs`](examples/holiday-gold-xau-and-meme-scanner.mjs) — Zero-dependency Node.js scanner querying `https://api.ours.meme/api/mcp` for 24/7 XAU Gold & BTC 50x Pyth perpetual funding skew and BEP-20 market creation parameters.
+- [`examples/loss-mining-and-dividend-calculator.mjs`](examples/loss-mining-and-dividend-calculator.mjs) — Zero-dependency CLI calculator (`node examples/loss-mining-and-dividend-calculator.mjs --loss 1000 --hold-hours 12 --days 28`) querying live 50x Pyth markets and computing exact `LossMining.sol` anti-wash weights and `CoinDaysDividend.sol` real USDC multipliers ([Loss Mining Docs](https://ours.meme/learn/loss-mining)).
