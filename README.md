@@ -130,3 +130,9 @@ Or ask your MCP-connected AI agent (using the 48 keyless read-only & unsigned-ca
 
 - [`examples/holiday-gold-xau-and-meme-scanner.mjs`](examples/holiday-gold-xau-and-meme-scanner.mjs) — Zero-dependency Node.js scanner querying `https://api.ours.meme/api/mcp` for 24/7 XAU Gold & BTC 50x Pyth perpetual funding skew and BEP-20 market creation parameters.
 - [`examples/loss-mining-and-dividend-calculator.mjs`](examples/loss-mining-and-dividend-calculator.mjs) — Zero-dependency CLI calculator (`node examples/loss-mining-and-dividend-calculator.mjs --loss 1000 --hold-hours 12 --days 28`) querying live 50x Pyth markets and computing exact `LossMining.sol` anti-wash weights and `CoinDaysDividend.sol` real USDC multipliers ([Loss Mining Docs](https://ours.meme/learn/loss-mining)).
+## Technical Deep-Dives & Calculators
+
+- [How T+1 Anti-Wash Loss Mining Works on BNB Smart Chain (LossMining.sol vs Synthetic Loss Farming)](https://gist.github.com/oursmemeg-dev/29406f8d42294a4fb6a448bc1361e003)
+- [Trading 24/7 On-Chain Gold (XAU-USD) 50x Perpetuals During Weekend & Holiday COMEX Closures on BNB Smart Chain](https://gist.github.com/oursmemeg-dev/f3e2372c12e116823f1645484f39180e)
+- [Connect Claude Code & Cursor to BNB Chain 50x Perpetuals & Loss-Mining Estimator via MCP (npx -y ours-mcp)](https://gist.github.com/oursmemeg-dev/e5d2a665f779d0f2da78fb41ab4e7eb6)
+- Interactive Loss-Mining & Dividend Calculator: [https://ours.meme/learn/loss-mining#calculator](https://ours.meme/learn/loss-mining#calculator)
