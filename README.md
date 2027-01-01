@@ -15,6 +15,7 @@ Official **Model Context Protocol (MCP)** server, **0-Gas TradingSession executo
 
 ## Protocol Highlights
 
+- **Genesis Top-10 Market Creator Incentive (50% Month-1 Revenue in Real USDC)**: Top 10 Mainnet Markets share **50% of Platform Month-1 Revenue in real USDC**! Launch your own independent perp market via [ours.meme/create](https://ours.meme/create), [ours.meme/create/import](https://ours.meme/create/import), or MCP `create_market` tools.
 - **Live T+1 Anti-Wash Loss Mining (`LossMining.sol`)**: `100%` liquidation weight, `24h` linear hold weight against wash-farming, and `T+1` transferable LP-locked tokens earning **7-day `1.2x` compounding Coin-Days USDC dividends** ([Loss Mining Guide](https://ours.meme/learn/loss-mining)).
 - **0% Profit Haircut + 0.02% / 0.035% OI-Balancing Fees + 24/7 XAU Gold 50x**: Creator-selectable OI-balancing fees (`0.02%` skew-improving / `0.035%` standard, or `2.5 bps` spread-only), `0%` profit haircut, and `5` live Pyth feeds (`BTC`, `ETH`, `BNB`, `SOL`, `24/7 XAU` Gold up to `50x` leverage) on **BNB Smart Chain Mainnet (`chainId 56`)**.
 - **Community & Updates**: [https://ours.meme/learn/loss-mining](https://ours.meme/learn/loss-mining) · [https://x.com/OursPerp](https://x.com/OursPerp)
