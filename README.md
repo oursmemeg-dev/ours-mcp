@@ -9,6 +9,7 @@ Official **Model Context Protocol (MCP)** server, **0-Gas TradingSession executo
 - **English Portal**: [https://ours.meme/en](https://ours.meme/en) | **简体中文**: [https://ours.meme](https://ours.meme) | **日本語**: [https://ours.meme/ja](https://ours.meme/ja) | **한국어**: [https://ours.meme/ko](https://ours.meme/ko)
 - **1-Click AI Session Pairing & Kill-Switch**: [https://ours.meme/agent](https://ours.meme/agent)
 - **56-Tool Agent & MCP Specification**: [https://ours.meme/agent.md](https://ours.meme/agent.md)
+- **TradingView PineScript v5 Indicators**: [oursmemeg-dev/ours-tradingview-indicators](https://github.com/oursmemeg-dev/ours-tradingview-indicators) (24/7 XAUUSD weekend gap tracker & 50x perp breakeven HUD)
 - **Bundled Agent Skill (`SKILL.md`)**: [`./skills/oursmeme/SKILL.md`](./skills/oursmeme/SKILL.md)
 
 ---
